@@ -90,7 +90,7 @@
 
 I'm always open to **collaborating on data science projects**, **internship opportunities**, or just a good conversation about tech!
 
-📧 1032240772@tcetmumbai.in
+📧 dpushkar911@gmail.com
 📍 Mumbai, Maharashtra
 
 ---
